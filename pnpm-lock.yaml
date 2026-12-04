@@ -21,7 +21,7 @@ importers:
         specifier: ^1.2.21
         version: 1.2.21
       '@iconify-json/lucide':
-        specifier: ^1.2.162
+        specifier: ^1.2.163
         version: 1.2.163
       '@iconify-json/simple-icons':
         specifier: ^1.2.105
