@@ -21,8 +21,8 @@ importers:
         specifier: ^1.2.21
         version: 1.2.21
       '@iconify-json/lucide':
-        specifier: ^1.2.163
-        version: 1.2.163
+        specifier: ^1.2.164
+        version: 1.2.165
       '@iconify-json/simple-icons':
         specifier: ^1.2.105
         version: 1.2.105
@@ -738,8 +738,8 @@ packages:
   '@iconify-json/logos@1.2.21':
     resolution: {integrity: sha512-iGTg0qaVfEvrmz7Cml9zDlv8S5wSOjn9Jg4MoTml9o/GKpMDbeF/tgtbPfR7/0UhzMnBfmmiKeyG6hlR3KpaaA==}
 
-  '@iconify-json/lucide@1.2.163':
-    resolution: {integrity: sha512-IWq7TAZTCWF5W7h4ijLCJVAiZhGyYovQoRLjIwmUYPbrwb1NLtf0N938YkVLeqvm/+EgNEj/z0RBGrMzA+ZvCw==}
+  '@iconify-json/lucide@1.2.165':
+    resolution: {integrity: sha512-S0nKm59gQlAkDFmda2PTUMWJG+QytmeEUULwhlGKTCxdm4Q8S9/bnNN9GF26GR253h/u5RUEWaYkR0WclW3AcA==}
 
   '@iconify-json/simple-icons@1.2.105':
     resolution: {integrity: sha512-HREIGvLmk33bCRtvFk4wFScBmiv1SkcQ0ofU3lyGq2NTWgDiT9rkxMd4NtldpgHtvnLPs1Aikzf1gJC2hQeDLA==}
@@ -7347,7 +7347,7 @@ snapshots:
     dependencies:
       '@iconify/types': 2.0.0
 
-  '@iconify-json/lucide@1.2.163':
+  '@iconify-json/lucide@1.2.165':
     dependencies:
       '@iconify/types': 2.0.0
 
