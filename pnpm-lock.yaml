@@ -12,11 +12,11 @@ importers:
   .:
     dependencies:
       '@ai-sdk/gateway':
-        specifier: ^3.0.248
-        version: 3.0.248(zod@4.6.7)
+        specifier: ^3.0.249
+        version: 3.0.251(zod@4.6.7)
       '@ai-sdk/vue':
-        specifier: ^3.0.343
-        version: 3.0.343(vue@3.5.46(typescript@5.9.3))(zod@4.6.7)
+        specifier: ^3.0.344
+        version: 3.0.346(vue@3.5.46(typescript@5.9.3))(zod@4.6.7)
       '@iconify-json/logos':
         specifier: ^1.2.21
         version: 1.2.21
@@ -48,8 +48,8 @@ importers:
         specifier: ^14.4.0
         version: 14.4.0(vue@3.5.46(typescript@5.9.3))
       ai:
-        specifier: ^6.0.343
-        version: 6.0.343(zod@4.6.7)
+        specifier: ^6.0.344
+        version: 6.0.346(zod@4.6.7)
       class-variance-authority:
         specifier: ^0.7.1
         version: 0.7.1
@@ -150,8 +150,8 @@ packages:
       bcrypt:
         optional: true
 
-  '@ai-sdk/gateway@3.0.248':
-    resolution: {integrity: sha512-a+7moqMkRb18OVL7ZlF1YdoYgkWDWUAUYSFQjEBbWvMnRBSSfT7o/NBJr1f4abqnSn0NNnnPQNyOYVkDX2ThPg==}
+  '@ai-sdk/gateway@3.0.251':
+    resolution: {integrity: sha512-L5ffahDmCYzZ3+zVQm9BeBvn3nlHIy9H+4tQKGeKNTrjwG8YIXhsuLN4WN/YgKsr4ba8EawyURuwJJMmGMOuiw==}
     engines: {node: '>=18'}
     peerDependencies:
       zod: ^3.25.76 || ^4.1.8
@@ -166,8 +166,8 @@ packages:
     resolution: {integrity: sha512-5lWq7zSfRaU5ylDESn3sDQjgGl2AI1vjZKO/6JY3aFW70ct4zcP1kN+ZUYOuTXr28fVsYbyu2YFhddLdIgQFZQ==}
     engines: {node: '>=18'}
 
-  '@ai-sdk/vue@3.0.343':
-    resolution: {integrity: sha512-9/HLLE0mGaeBVRHXa8Y2f6cLPsLr9KqTnMfEsXzexPfawFBZlU+z9bZ6wIw1lJKCFHsWvUl8lq2AWsyL0RcXyA==}
+  '@ai-sdk/vue@3.0.346':
+    resolution: {integrity: sha512-Lqw8eCLkrWNFEuU3vzHgLVdakk2H13ak7hdLSxOAtB9/8+XX77kmv2FpDoZwZJqfjaVh9c4S+g1WzRovoKJ2pA==}
     engines: {node: '>=18'}
     peerDependencies:
       vue: ^3.3.4
@@ -2846,8 +2846,8 @@ packages:
     resolution: {integrity: sha512-kja8j7PjmncONqaTsB8fQ+wE2mSU2DJ9D4XKoJ5PFWIdRMa6SLSN1ff4mOr4jCbfRSsxR4keIiySJU0N9T5hIQ==}
     engines: {node: '>= 8.0.0'}
 
-  ai@6.0.343:
-    resolution: {integrity: sha512-JRRgXD2qAkEdSNzRpbLaCdiJgTGhris+CKPq8AmAJzM9iHXyFXI2UkxrhiV7ASeBa4c3UpkcvhZHH9gAyBhvWA==}
+  ai@6.0.346:
+    resolution: {integrity: sha512-JuJViWfK3l86DWnunweLf15d1TI6luvsNcZXmRWhnm5Xs09ADMIMan+m+6aS3lfAd18xqoGhJm69P9VXH31y/Q==}
     engines: {node: '>=18'}
     peerDependencies:
       zod: ^3.25.76 || ^4.1.8
@@ -6737,7 +6737,7 @@ snapshots:
       '@phc/format': 1.0.0
       '@poppinss/utils': 6.10.1
 
-  '@ai-sdk/gateway@3.0.248(zod@4.6.7)':
+  '@ai-sdk/gateway@3.0.251(zod@4.6.7)':
     dependencies:
       '@ai-sdk/provider': 3.0.19
       '@ai-sdk/provider-utils': 4.0.69(zod@4.6.7)
@@ -6756,10 +6756,10 @@ snapshots:
     dependencies:
       json-schema: 0.4.0
 
-  '@ai-sdk/vue@3.0.343(vue@3.5.46(typescript@5.9.3))(zod@4.6.7)':
+  '@ai-sdk/vue@3.0.346(vue@3.5.46(typescript@5.9.3))(zod@4.6.7)':
     dependencies:
       '@ai-sdk/provider-utils': 4.0.69(zod@4.6.7)
-      ai: 6.0.343(zod@4.6.7)
+      ai: 6.0.346(zod@4.6.7)
       swrv: 1.1.0(vue@3.5.46(typescript@5.9.3))
       vue: 3.5.46(typescript@5.9.3)
     transitivePeerDependencies:
@@ -9857,9 +9857,9 @@ snapshots:
     dependencies:
       humanize-ms: 1.2.1
 
-  ai@6.0.343(zod@4.6.7):
+  ai@6.0.346(zod@4.6.7):
     dependencies:
-      '@ai-sdk/gateway': 3.0.248(zod@4.6.7)
+      '@ai-sdk/gateway': 3.0.251(zod@4.6.7)
       '@ai-sdk/provider': 3.0.19
       '@ai-sdk/provider-utils': 4.0.69(zod@4.6.7)
       '@opentelemetry/api': 1.9.0
